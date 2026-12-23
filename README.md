@@ -1,6 +1,6 @@
 # Arbiters Weapons: weapons and shields
 
-Every weapon and shield in Arbiters Weapons 2.0.3 for Minecraft 1.20.1 (Fabric): 184 weapons and 18 shields, with their stats, bonuses and where to get them.
+Every weapon and shield in Arbiters Weapons 2.0.4 for Minecraft 1.20.1 (Fabric): 184 weapons and 18 shields, with their stats, bonuses and where to get them.
 
 **Jump to:** [Swords](#swords) | [Axes](#axes) | [Daggers](#daggers) | [Rapiers](#rapiers) | [Maces](#maces) | [Mauls](#mauls) | [Scythes](#scythes) | [Spears](#spears) | [Bows](#bows) | [Crossbows](#crossbows) | [Guns](#guns) | [Rods](#rods) | [Staffs](#staffs) | [Shields](#shields) | [Ammunition](#ammunition) | [Basic recipes](#basic-recipes) | [Elements](#elements) | [Effects](#effects)
 
