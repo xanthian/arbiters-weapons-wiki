@@ -490,6 +490,16 @@ Bleed, Poison and Weaken leave 15 seconds of immunity when they end. Berserk, Bl
 | ![](images/effects/res_up.png)<br>**Resistance Up** | 25% less magic damage taken |
 | ![](images/effects/thorns.png)<br>**Thorns** | 20% of the health you lose goes back to the attacker |
 
+**Death's Due** gives you a random buff for 10 seconds when it kills. It can be any buff above, any Aegis or immunity, Dark Barrier, or one of these, which only it can give:
+
+| Effect | What it does |
+| --- | --- |
+| ![](images/effects/barrier.png)<br>**Barrier** | Blocks the next debuff, then ends |
+| ![](images/effects/boon.png)<br>**Boon** | Your next attack to land is a critical hit |
+| ![](images/effects/focus.png)<br>**Focus** | Your next attack to land does double damage |
+| ![](images/effects/mirage.png)<br>**Mirage** | Avoids the next attack against you, then ends |
+| ![](images/effects/rebirth.png)<br>**Rebirth** | A killing blow leaves you on 20% health instead, then it ends. It cannot save you from the void |
+
 ### Immunities
 
 Held gear can make you immune to a debuff for as long as you hold it.
